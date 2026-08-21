@@ -1,0 +1,6 @@
+{
+  "name": "Convex Iran - Industrial Automation",
+  "description": "پرتال جامع اتوماسیون صنعتی، سیستم‌های کنترل دقیق PLC، کاتالوگ محصولات، استعلام قیمت و پنل مدیریت محتوا",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
